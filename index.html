@@ -19,12 +19,14 @@
        preferences and widget selections you enter in app-private storage on your device.
        When you select a widget photo, the app keeps a local copy of the image pixels
        and excludes metadata such as camera details and location. The app
-       has no user accounts, ads, analytics or server connection.</p>
+       has no user accounts, ads, analytics or server connection. If you set up a new phone
+       from this one, Android can copy the app’s data directly between the two devices.
+       It is never included in a cloud backup.</p>
     <h2>Backups and sharing</h2>
     <p>When you export, copy or share data, you choose where the copy goes.
        Apps, people and storage services you select may retain that copy. Daily Curve
-       does not receive it. A backup or widget style file may include a widget background
-       photo. Import reads the file or clipboard text you choose. Temporary files made
+       does not receive it. A backup includes widget background photos. A shared widget appearance includes the
+       photo only if you choose so. Import reads the file or clipboard text you choose. Temporary files made
        for the Android share chooser are kept in the app’s private cache and old files
        are cleared as the app runs.</p>
     <h2>Home-screen widgets</h2>
@@ -34,8 +36,8 @@
     <h2>Diagnostics</h2>
     <p>The app stores technical details about the most recent crash on your device. The report excludes tracker names, values, notes and crash messages. You can review it and choose whether and where to share it.</p>
     <h2>Retention and deletion</h2>
-    <p>Entries stay on your device until you delete them, delete their tracker, or explicitly
-       replace the data during restore. You can remove a widget photo in Widget appearance.
+    <p>Entries stay on your device until you delete them, delete their tracker, or explicitly replace the data during restore. Before each import, the app keeps a private
+       copy of the data for 7 days so that you can undo the import. You can remove a widget photo in Widget appearance.
        Clearing app storage or uninstalling the app removes its local data. Exported copies
        remain wherever you saved them until you delete them there.</p>
     <h2>Contact</h2>
